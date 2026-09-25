@@ -1,0 +1,12 @@
+{
+  "name": "dinesh-portfolio",
+  "version": "2.0.0",
+  "description": "Static portfolio for Dinesh Kumar S — Frontend & iGaming Game Developer, with playable demo games. Hosted on GitHub Pages.",
+  "scripts": {
+    "serve": "npx --yes http-server . -p 4173 -c-1",
+    "test": "echo \"No automated tests. Run npm run serve and check the page.\""
+  },
+  "keywords": [],
+  "author": "Dinesh Kumar S",
+  "license": "ISC"
+}
